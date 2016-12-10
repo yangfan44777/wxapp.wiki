@@ -3,7 +3,7 @@
 ## 店铺
 > 根据店铺id获取店铺信息
 
-    query Store(id:_店铺id_) {
+    query Store(id:_店铺id_ _sfjk_) {
         id, //店铺唯一id
         name, //店铺名称
         description, //店铺描述
