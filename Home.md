@@ -2,6 +2,7 @@
 
 ## 店铺
 > 获取店铺信息
+
    `query Store{
         id,
         name,
