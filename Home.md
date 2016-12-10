@@ -1,7 +1,8 @@
 # 接口
 
 ## 店铺
-    `query Store{
+> 获取店铺信息
+   `query Store{
         id,
         name,
         description,
