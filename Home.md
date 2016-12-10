@@ -1,14 +1,14 @@
 # 接口
 
 ## 店铺
-> 获取店铺信息
+> 根据店铺id获取店铺信息
 
-   `query Store{
-        id,
-        name,
-        description,
-        pic
-    }`
+    `query Store(id:* 店铺id) {
+        id, //店铺唯一id
+        name, //店铺名称
+        description, //店铺描述
+        logo(size) //店铺logo
+     }`
 ## 商品
 ## 商品列表
 ## 订单
