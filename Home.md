@@ -3,12 +3,13 @@
 ## 店铺
 > 根据店铺id获取店铺信息
 
-    query Store(id:_* 店铺id *_) {
+    query Store(id:) {
         id, //店铺唯一id
         name, //店铺名称
         description, //店铺描述
         logo(size) //店铺logo
      }
+_asdf_
 ## 商品
 ## 商品列表
 ## 订单
